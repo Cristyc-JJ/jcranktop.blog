@@ -1,0 +1,20 @@
+{
+  "name": "jcranktop-blog",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "机场TOP榜 (jcranktop.blog) - VitePress 机场推荐排行榜、品牌数据库与网络技术知识库",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs --port 4173",
+    "typecheck": "tsc --noEmit",
+    "seo:overlap": "node C:/Users/Administrator/.gemini/config/skills/bing-blog-seo/scripts/overlap.mjs docs",
+    "seo:check": "node C:/Users/Administrator/.gemini/config/skills/bing-blog-seo/scripts/check.mjs docs/.vitepress/dist https://jcranktop.blog"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "vitepress": "^1.6.3",
+    "vue": "^3.5.13"
+  }
+}

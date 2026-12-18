@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 40" fill="none" role="img" aria-label="机场TOP榜">
+  <rect x="2" y="4" width="32" height="32" rx="8" fill="#0B1324"/>
+  <circle cx="18" cy="20" r="10" stroke="#38BDF8" stroke-width="1.5" stroke-opacity="0.7"/>
+  <ellipse cx="18" cy="20" rx="5" ry="10" stroke="#38BDF8" stroke-width="1.2" stroke-opacity="0.5"/>
+  <path d="M12 22L18 13L24 22" stroke="#F59E0B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="18" cy="13" r="2" fill="#F59E0B"/>
+  <text x="44" y="25" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="700" fill="#0F172A">机场<tspan fill="#D97706">TOP</tspan>榜</text>
+</svg>
