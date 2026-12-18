@@ -1,8 +1,6 @@
 User-agent: *
 Allow: /
 
-# 禁止抓取无意义的查询参数与内部构建路径
-Disallow: /*?*
 Disallow: /assets/*.map
 
 Sitemap: https://jcranktop.blog/sitemap.xml
