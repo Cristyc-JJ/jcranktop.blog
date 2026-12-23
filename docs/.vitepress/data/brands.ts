@@ -57,6 +57,7 @@ export interface BrandRecord {
   logoIsPlaceholder: boolean
   logoNote: string
   registerUrl: string
+  registerUrls?: string[]
   couponCode: TrackedField
   tagline: string
   summary: TrackedField
@@ -84,6 +85,12 @@ export interface BrandRecord {
 }
 
 const VERIFIED_AT = '2026-12-18'
+
+export const EDGENOVA_REGISTER_URLS = [
+  'https://vip02.edgenovaaff.cc/#/register?code=WWiIvxL9',
+  'https://vip03.edgenovaaff.cc/#/register?code=WWiIvxL9',
+  'https://vip01.edgenovaaff.cc/#/register?code=WWiIvxL9',
+]
 
 const official = <T = string>(
   value: T,
@@ -122,7 +129,8 @@ export const BRANDS: BrandRecord[] = [
     logo: '/brand-logos/edgenova.webp',
     logoIsPlaceholder: false,
     logoNote: '官方品牌标识',
-    registerUrl: 'https://cristyc.edgenovaaff.cc/#/?code=WWiIvxL9',
+    registerUrl: EDGENOVA_REGISTER_URLS[0],
+    registerUrls: EDGENOVA_REGISTER_URLS,
     couponCode: official('通过本站专属入口注册可享新用户首月 9 折起优惠'),
     tagline: '本站唯一重点推荐 · IEPL 混合专线与多协议低延迟架构',
     summary: official(

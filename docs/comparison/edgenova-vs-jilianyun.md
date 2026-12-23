@@ -42,7 +42,7 @@ description: 客观对比边缘节点与极连云在套餐价格、月流量、�
 
 ## 三、怎么选更适合你？
 
-- **个人主力、重视全面协议与高性价比旗舰年付**：优先选择主推品牌 **[边缘节点](/brands/edgenova/)**（[前往边缘节点官网注册](https://cristyc.edgenovaaff.cc/#/?code=WWiIvxL9){target="_blank" rel="sponsored nofollow noopener noreferrer"}）。
+- **个人主力、重视全面协议与高性价比旗舰年付**：优先选择主推品牌 **[边缘节点](/brands/edgenova/)**（[前往边缘节点官网注册](https://vip02.edgenovaaff.cc/#/register?code=WWiIvxL9){target="_blank" rel="sponsored nofollow noopener noreferrer"}）。
 - **同时在线设备超过 8 台、或希望低价轻量年付作全专线主力/备用**：可以考虑 **[极连云](/brands/jilianyun/)**（[前往极连云官网注册](https://vipmjj01.jlyvipaff.com/#/?code=Uc4Y2yl5){target="_blank" rel="sponsored nofollow noopener noreferrer"}）。
 
 ---
